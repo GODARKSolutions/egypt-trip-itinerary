@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated PDFs (optional - remove this line if you want to commit PDFs)
+*.pdf
+
+# IDE files
+.vscode/
+.idea/
+*.swp
